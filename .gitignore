@@ -1,0 +1,11 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Fichiers générés
+models/*.joblib
+.ipynb_checkpoints/
